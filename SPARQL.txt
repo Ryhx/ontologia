@@ -1,0 +1,44 @@
+ -- Objetos e suas localizações
+
+PREFIX : <http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#>
+
+SELECT ?objeto ?local WHERE {
+  ?objeto a :Objeto .
+  ?objeto :situadoEm ?local .
+}
+
+
+
+-- Objetos e seus fabricantes
+
+PREFIX : <http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#>
+
+SELECT ?objeto ?fabricante WHERE {
+  ?objeto a :Objeto .
+  ?objeto :Fabricante ?fabricante .
+}
+
+
+
+-- Objetos que compartilham o mesmo fabricante
+
+PREFIX : <http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#>
+
+SELECT ?objeto1 ?objeto2 ?fabricante WHERE {
+  ?objeto1 a :Objeto .
+  ?objeto2 a :Objeto .
+  ?objeto1 :Fabricante ?fabricante .
+  ?objeto2 :Fabricante ?fabricante .
+  FILTER(?objeto1 != ?objeto2)
+}
+
+
+-- Objetos que tenham relacionamento POR
+
+PREFIX : <http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#>
+
+SELECT ?objeto1 ?objeto2 WHERE {
+  ?objeto1 a :Objeto .
+  ?objeto2 a :Objeto .
+  ?objeto1 :relPOR ?objeto2 .
+}

@@ -1,0 +1,1223 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/"
+     xml:base="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+     xmlns:swrla="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#"
+     xmlns:swrlb="http://www.w3.org/2003/11/swrlb#"
+     xmlns:SIOTOntology="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology">
+        <rdfs:comment>Ontologia que modela relacionamentos na SIoT</rdfs:comment>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled -->
+
+    <owl:AnnotationProperty rdf:about="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/Descricao -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/Descricao"/>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/ID -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/ID"/>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/Latitude -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/Latitude"/>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/Longitude -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/Longitude"/>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/NumeroDeAmigos -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/NumeroDeAmigos"/>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/Qualificacao -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/Qualificacao"/>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/disponibiliza -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/disponibiliza"/>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/entregaAo -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/entregaAo"/>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/executadoPor -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/executadoPor"/>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/oferece -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/oferece"/>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/possui -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/possui"/>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/relCLOR -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/relCLOR"/>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/relCWOR -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/relCWOR"/>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/relGOR -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/relGOR"/>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/relGSTOR -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/relGSTOR"/>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/relOOR -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/relOOR"/>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/relPOR -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/relPOR"/>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/relSIBOR -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/relSIBOR"/>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/relSOR -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/relSOR"/>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/relSTGOR -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/relSTGOR"/>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/relSVOR -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/relSVOR"/>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/situadoEm -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/situadoEm"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#disponibiliza -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#disponibiliza">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#fazParteDe"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Aplicacao"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Solucao"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#entregaAo -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#entregaAo">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#executadoPor"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Servico"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#executadoPor -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#executadoPor">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Servico"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#fazParteDe -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#fazParteDe">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Solucao"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Aplicacao"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#integraA -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#integraA">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#oferece"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Servico"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Solucao"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#oferece -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#oferece">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Solucao"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Servico"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#pertenceA -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#pertenceA">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#possui"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Dono"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#possui -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#possui">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Dono"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relCLOR -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relCLOR">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relacionaCom"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relCWOR -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relCWOR">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relacionaCom"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relGOR -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relGOR">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relacionaCom"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relGSTOR -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relGSTOR">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relacionaCom"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relOOR -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relOOR">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relacionaCom"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relPOR -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relPOR">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relacionaCom"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relSIBOR -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relSIBOR">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relacionaCom"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relSOR -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relSOR">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relacionaCom"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relSTGOR -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relSTGOR">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relacionaCom"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relSVOR -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relSVOR">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relacionaCom"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relacionaCom -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relacionaCom">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#situadoEm -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#situadoEm">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Localizacao"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Descricao -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Descricao">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Fabricante -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Fabricante">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#ID -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#ID">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Latitude -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Latitude">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Localizacao"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Longitude -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Longitude">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Localizacao"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#NúmeroDeAmigos -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#NúmeroDeAmigos">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Qualificacao -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Qualificacao">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Aplicacao -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Aplicacao"/>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Dono -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Dono"/>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Localizacao -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Localizacao"/>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Servico -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Servico"/>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Solucao -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Solucao"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#App1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#App1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Aplicacao"/>
+        <SIOTOntology:disponibiliza rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Solucao1"/>
+        <SIOTOntology:Descricao>Aplicacao1</SIOTOntology:Descricao>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#App2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#App2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Aplicacao"/>
+        <SIOTOntology:disponibiliza rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Solucao2"/>
+        <SIOTOntology:Descricao>Aplicacao2</SIOTOntology:Descricao>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Dono1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Dono1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Dono"/>
+        <SIOTOntology:possui rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Obj1"/>
+        <SIOTOntology:possui rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Obj3"/>
+        <SIOTOntology:Descricao>Don1</SIOTOntology:Descricao>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Dono2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Dono2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Dono"/>
+        <SIOTOntology:possui rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Obj2"/>
+        <SIOTOntology:Descricao>Don2</SIOTOntology:Descricao>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Loc1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Loc1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Localizacao"/>
+        <SIOTOntology:Descricao>Local1</SIOTOntology:Descricao>
+        <SIOTOntology:Latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#double">-15.6565</SIOTOntology:Latitude>
+        <SIOTOntology:Longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#double">-20.333</SIOTOntology:Longitude>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Loc2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Loc2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Localizacao"/>
+        <SIOTOntology:Descricao>Local2</SIOTOntology:Descricao>
+        <SIOTOntology:Latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#double">-10.9488</SIOTOntology:Latitude>
+        <SIOTOntology:Longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#double">10.6335</SIOTOntology:Longitude>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Obj1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Obj1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+        <SIOTOntology:entregaAo rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Servico1"/>
+        <SIOTOntology:pertenceA rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Dono1"/>
+        <SIOTOntology:situadoEm rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Loc1"/>
+        <SIOTOntology:Descricao>Objeto1</SIOTOntology:Descricao>
+        <SIOTOntology:Fabricante>Fabricante1</SIOTOntology:Fabricante>
+        <SIOTOntology:ID>OBJ_01</SIOTOntology:ID>
+        <SIOTOntology:NúmeroDeAmigos rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</SIOTOntology:NúmeroDeAmigos>
+        <SIOTOntology:Qualificacao>Qualificacao1</SIOTOntology:Qualificacao>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Obj2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Obj2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+        <SIOTOntology:entregaAo rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Servico2"/>
+        <SIOTOntology:pertenceA rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Dono2"/>
+        <SIOTOntology:situadoEm rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Loc2"/>
+        <SIOTOntology:Descricao>Objeto2</SIOTOntology:Descricao>
+        <SIOTOntology:Fabricante>Fabricante2</SIOTOntology:Fabricante>
+        <SIOTOntology:ID>OBJ_02</SIOTOntology:ID>
+        <SIOTOntology:NúmeroDeAmigos rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</SIOTOntology:NúmeroDeAmigos>
+        <SIOTOntology:Qualificacao>Qualificacao2</SIOTOntology:Qualificacao>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Obj3 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Obj3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+        <SIOTOntology:entregaAo rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Servico1"/>
+        <SIOTOntology:pertenceA rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Dono1"/>
+        <SIOTOntology:situadoEm rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Loc1"/>
+        <SIOTOntology:Descricao>Objeto3</SIOTOntology:Descricao>
+        <SIOTOntology:Fabricante>Fabricante2</SIOTOntology:Fabricante>
+        <SIOTOntology:ID>OBJ_03</SIOTOntology:ID>
+        <SIOTOntology:NúmeroDeAmigos rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</SIOTOntology:NúmeroDeAmigos>
+        <SIOTOntology:Qualificacao>Qualificacao3</SIOTOntology:Qualificacao>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Servico1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Servico1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Servico"/>
+        <SIOTOntology:executadoPor rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Obj1"/>
+        <SIOTOntology:executadoPor rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Obj3"/>
+        <SIOTOntology:integraA rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Solucao1"/>
+        <SIOTOntology:Descricao>Serv1</SIOTOntology:Descricao>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Servico2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Servico2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Servico"/>
+        <SIOTOntology:executadoPor rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Obj2"/>
+        <SIOTOntology:integraA rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Solucao2"/>
+        <SIOTOntology:Descricao>Serv2</SIOTOntology:Descricao>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Solucao1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Solucao1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Solucao"/>
+        <SIOTOntology:fazParteDe rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#App1"/>
+        <SIOTOntology:oferece rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Servico1"/>
+        <SIOTOntology:Descricao>Sol1</SIOTOntology:Descricao>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Solucao2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Solucao2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Solucao"/>
+        <SIOTOntology:fazParteDe rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#App2"/>
+        <SIOTOntology:oferece rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Servico2"/>
+        <SIOTOntology:Descricao>Sol2</SIOTOntology:Descricao>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Aplicacao"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Dono"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Localizacao"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Servico"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Solucao"/>
+        </owl:members>
+    </rdf:Description>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Rules
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/d">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/x">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/y">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/serv1">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/solucao1">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/app">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/serv2">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/solucao2">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/servico">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/loc">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/f">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment>Co-work</rdfs:comment>
+        <rdfs:label>CWOR</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/x"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#entregaAo"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/x"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/serv1"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#integraA"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/serv1"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/solucao1"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#fazParteDe"/>
+                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/solucao1"/>
+                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/app"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                <rdf:first>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+                                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/y"/>
+                                                    </rdf:Description>
+                                                </rdf:first>
+                                                <rdf:rest>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                        <rdf:first>
+                                                            <rdf:Description>
+                                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#entregaAo"/>
+                                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/y"/>
+                                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/serv2"/>
+                                                            </rdf:Description>
+                                                        </rdf:first>
+                                                        <rdf:rest>
+                                                            <rdf:Description>
+                                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                                <rdf:first>
+                                                                    <rdf:Description>
+                                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#integraA"/>
+                                                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/serv2"/>
+                                                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/solucao2"/>
+                                                                    </rdf:Description>
+                                                                </rdf:first>
+                                                                <rdf:rest>
+                                                                    <rdf:Description>
+                                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                                        <rdf:first>
+                                                                            <rdf:Description>
+                                                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#fazParteDe"/>
+                                                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/solucao2"/>
+                                                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/app"/>
+                                                                            </rdf:Description>
+                                                                        </rdf:first>
+                                                                        <rdf:rest>
+                                                                            <rdf:Description>
+                                                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                                                <rdf:first>
+                                                                                    <rdf:Description>
+                                                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DifferentIndividualsAtom"/>
+                                                                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/x"/>
+                                                                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/y"/>
+                                                                                    </rdf:Description>
+                                                                                </rdf:first>
+                                                                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                                                            </rdf:Description>
+                                                                        </rdf:rest>
+                                                                    </rdf:Description>
+                                                                </rdf:rest>
+                                                            </rdf:Description>
+                                                        </rdf:rest>
+                                                    </rdf:Description>
+                                                </rdf:rest>
+                                            </rdf:Description>
+                                        </rdf:rest>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relCWOR"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/x"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/y"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment>Service</rdfs:comment>
+        <rdfs:label>SVOR</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/x"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#entregaAo"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/x"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/servico"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/y"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#entregaAo"/>
+                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/y"/>
+                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/servico"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                <rdf:first>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DifferentIndividualsAtom"/>
+                                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/x"/>
+                                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/y"/>
+                                                    </rdf:Description>
+                                                </rdf:first>
+                                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                            </rdf:Description>
+                                        </rdf:rest>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relSVOR"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/x"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/y"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment>Co-location</rdfs:comment>
+        <rdfs:label>CLOR</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/x"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                <swrl:classPredicate rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/y"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#situadoEm"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/x"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/loc"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#situadoEm"/>
+                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/y"/>
+                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/loc"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                <rdf:first>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DifferentIndividualsAtom"/>
+                                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/x"/>
+                                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/y"/>
+                                                    </rdf:Description>
+                                                </rdf:first>
+                                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                            </rdf:Description>
+                                        </rdf:rest>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relCLOR"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/x"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/y"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment>Parental</rdfs:comment>
+        <rdfs:label>POR</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/x"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                <swrl:classPredicate rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/y"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Fabricante"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/x"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/f"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Fabricante"/>
+                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/y"/>
+                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/f"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                <rdf:first>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DifferentIndividualsAtom"/>
+                                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/x"/>
+                                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/y"/>
+                                                    </rdf:Description>
+                                                </rdf:first>
+                                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                            </rdf:Description>
+                                        </rdf:rest>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relPOR"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/x"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/y"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment>Ownership</rdfs:comment>
+        <rdfs:label>OOR</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Dono"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/d"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                <swrl:classPredicate rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/x"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#Objeto"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/y"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#possui"/>
+                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/d"/>
+                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/x"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                <rdf:first>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#possui"/>
+                                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/d"/>
+                                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/y"/>
+                                                    </rdf:Description>
+                                                </rdf:first>
+                                                <rdf:rest>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                        <rdf:first>
+                                                            <rdf:Description>
+                                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DifferentIndividualsAtom"/>
+                                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/x"/>
+                                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/y"/>
+                                                            </rdf:Description>
+                                                        </rdf:first>
+                                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                                    </rdf:Description>
+                                                </rdf:rest>
+                                            </rdf:Description>
+                                        </rdf:rest>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology#relOOR"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/x"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/mathe/ontologies/2025/2/SIOTOntology/y"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
